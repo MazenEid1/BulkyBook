@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BulkyBook.Business/BulkyBook.Business.csproj" Id="d42a7b0a-6ec3-47ec-9c01-9289c9ad6071" />
+  <Project Path="BulkyBook.DataAccess/BulkyBook.DataAccess.csproj" Id="8b4fad3f-2ee3-4d63-83be-e37cb8d8ef15" />
+  <Project Path="BulkyBook.Models/BulkyBook.Models.csproj" Id="44a46e75-1760-4e6e-897e-e2d3997d7c40" />
+  <Project Path="BulkyBook.Utility/BulkyBook.Utility.csproj" Id="96e706a1-0dfe-4b31-8c9f-609960418774" />
+  <Project Path="BulkyBookWeb/BulkyBookWeb.csproj" />
+</Solution>

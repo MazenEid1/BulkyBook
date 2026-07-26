@@ -1,0 +1,157 @@
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation\LICENSE.md
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\dist\jquery.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\js\orders.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation\dist\additional-methods.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\css\site.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\dist\jquery.slim.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\dist\jquery.slim.min.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\dist\jquery.slim.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\js\products.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\js\site.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\js\users.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\favicon.ico
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\dist\jquery.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\LICENSE.txt
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\js\dashboard.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+F:\mazen\C# Projects\Mvc Udemy Course\Copies\BulkyBook\BulkyBookWeb\wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\images\Book Image\Book 1.png
+wwwroot\images\Book Image\Book 2.png
+wwwroot\images\Book Image\Book 3.png
+wwwroot\images\Book Image\Book 4.png
+wwwroot\images\Book Image\Book 5.png
+wwwroot\images\Book Image\Book 6.png
+wwwroot\images\Book Image\Book 7.png
+wwwroot\images\Book Image\Book 8.png
+wwwroot\images\book.png
+wwwroot\images\confirmed.png
+wwwroot\images\products\058c4bee-fdb8-4e77-8907-ccf4e52f3a4d.png
+wwwroot\images\products\154ad527-d950-4252-bb9b-545096eabc4e.png
+wwwroot\images\products\17bd7bc7-598e-4e89-90e2-14b86701c97a.png
+wwwroot\images\products\41e699c7-996b-48c7-a6a1-58314e563a88.png
+wwwroot\images\products\42b8d256-7152-4846-a31b-5e28879ea3bd.png
+wwwroot\images\products\44c3f6e8-9f7a-4380-9003-c3146b12490d.png
+wwwroot\images\products\69df851e-415c-44d1-b57c-6d8366026a7d.jpg
+wwwroot\images\products\b2b64429-071d-405e-af5e-baed00d89229.png
+wwwroot\images\products\ba11c8d1-6858-465b-8ed3-bece9056df27.png
+wwwroot\images\products\c0af3ea3-ba6c-4af4-8254-d6b8ab50d0ac.png
+wwwroot\images\products\c7383bec-a2df-4e75-8d23-fa9f7423c294.png
+wwwroot\images\products\e91613a1-18f9-490e-b945-f47c9dead30c.png
+wwwroot\images\products\f123df98-be9f-40ee-86b4-6295664556ec.png
+wwwroot\images\products\fe9bde1b-9e49-4d82-8928-ba391e4635b6.png
+wwwroot\js\dashboard.js
+wwwroot\js\orders.js
+wwwroot\js\products.js
+wwwroot\js\site.js
+wwwroot\js\users.js
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
